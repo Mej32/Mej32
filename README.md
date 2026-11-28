@@ -1,79 +1,9 @@
-<div align="center">
+<img src="./cabecera.svg" alt="Montañas nevadas animadas con terminal: Jesús «Mej» Ballesteros, sysadmin y redes" width="100%"/>
 
-<img src="./montanas.svg" alt="Montañas nevadas con nieve cayendo" width="100%"/>
+<img src="https://images.weserv.nl/?url=github.com/Mej32.png&w=180&h=180&fit=cover&mask=circle" alt="Foto de perfil de Mej" width="76" align="right"/>
 
-<br/><br/>
-
-<img src="./banner.svg" alt="Terminal animada: Jesús «Mej» Ballesteros, sysadmin y redes" width="100%"/>
-
-<br/><br/>
-
-<img src="https://images.weserv.nl/?url=github.com/Mej32.png&w=180&h=180&fit=cover&mask=circle" alt="Foto de perfil de Mej" width="180"/>
-
-# ¡Buenas! Soy Mej 👋
-
-**Estudiante de 4º de Ingeniería Informática (Tecnologías de la Información) · Universidad de Alicante**
-
-![Linux](https://img.shields.io/badge/Linux-sysadmin-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Redes](https://img.shields.io/badge/Redes-networking-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Homelab](https://img.shields.io/badge/Homelab-self--hosted-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
-
-</div>
-
----
-
-## 🧑‍💻 Sobre mí
-
-```yaml
-nombre: Jesús Ballesteros Navarro
-alias: Mej
-ubicación: Alicante, España
-estudios: Ingeniería Informática, 4º curso (EPS, UA)
-sistema: Arch Linux + Hyprland + Kitty
-idiomas: [Castellano, Valenciano B2, Inglés B1]
-objetivo: Administración de sistemas y redes
-especialización futura: Ciberseguridad
-```
-
-## 🔥 Lo que me mueve
-
-- 🔧 **Entender las cosas por dentro.** Por eso monté un Linux desde cero.
-- 🏠 **Aprender rompiendo (y arreglando).** Mi homelab es mi banco de pruebas.
-- ✈️ **Trabajar en infraestructuras que no pueden fallar.** Redes y sistemas de los que depende gente de verdad.
-- 📈 **Crecer paso a paso.** Terminar la carrera, certificarme y seguir subiendo.
-
-## 🛡️ Hacia dónde voy: ciberseguridad
-
-Quiero especializarme en **ciberseguridad** y tengo como objetivo cursar el **[Máster Universitario en Ciberseguridad](https://web.ua.es/es/masteres/ciberseguridad/) de la Universidad de Alicante**. Mi base en sistemas y redes es el punto de partida, y Komainu, mi primer gran paso.
-
-## 🏆 Logros por área
-
-| Área | Logros |
-|---|---|
-| 🐧 **Sistemas** | Linux From Scratch completado · Arch Linux como sistema diario |
-| 🌐 **Redes** | VLANs, OSPF y VRRP en el homelab · Prácticas de DMVPN, IPSec y EIGRP · Laboratorios en GNS3 |
-| 🏠 **Self-hosting** | Raspberry Pi 5 con Pi-hole (DNS/DHCP), Tailscale, Nextcloud + Collabora y Samba en Docker |
-| ☁️ **Cloud** | WordPress en alta disponibilidad en AWS (VPC, EFS, ALB, OpenVPN) |
-| 🛡️ **Seguridad** | IDS con Snort en AWS · Desarrollando un IDS propio a nivel de kernel |
-| ⚙️ **Paralelismo y distribuidos** | Paralelización con MPI · Práctica distribuida con Kafka en AWS (en equipo) |
-| 💻 **Desarrollo** | Proyectos en C, C++, C#, Python y Laravel |
-| 🖥️ **Hardware** | Montaje de mi propio PC (Ryzen 7 9700X + RTX 3060) · SAI configurado en casa |
-
-## 🚀 Proyecto estrella: Komainu
-
-> **IDS a nivel de kernel** con eBPF/XDP. Es mi Trabajo de Fin de Grado, **en desarrollo**: un servicio para cualquier Linux que evaluaré frente a Suricata.
-
-👉 [github.com/Mej32/Komainu](https://github.com/Mej32/Komainu)
-
-## 📂 Otros repositorios
-
-- [**MPI-IC**](https://github.com/Mej32/MPI-IC) · Paralelización con MPI (C)
-- [**P2-UA-Estudio**](https://github.com/Mej32/P2-UA-Estudio) · C++
-- [**Practica_3_HADA**](https://github.com/Mej32/Practica_3_HADA) · C#
-
-## 🧰 Stack
-
-<div align="center">
+### ¡Buenas! Soy Mej 👋
+<sub>4º de Ingeniería Informática (TI) · Universidad de Alicante · Sistemas, redes y, a futuro, ciberseguridad</sub>
 
 ![Arch](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -86,19 +16,78 @@ Quiero especializarme en **ciberseguridad** y tengo como objetivo cursar el **[M
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+<sub>
 
-## 🎯 Próximos retos
+**🚀 [Komainu](https://github.com/Mej32/Komainu)** · TFG en desarrollo<br/>
+IDS a nivel de kernel (eBPF/XDP) para cualquier Linux, con tres niveles de log. Lo evaluaré en un laboratorio GNS3, comparándolo con Suricata, entre otras pruebas.
 
-<img src="./flecha.svg" alt="➜" width="36"/> Terminar la carrera (curso 2026-27)<br/>
-<img src="./flecha.svg" alt="➜" width="36"/> Sacar adelante Komainu como TFG<br/>
-<img src="./flecha.svg" alt="➜" width="36"/> Preparar el CCNA<br/>
-<img src="./flecha.svg" alt="➜" width="36"/> Cursar el Máster en Ciberseguridad de la UA<br/>
+**📂 Repositorios**<br/>
+[EVCharging_Release](https://github.com/Mej32/EVCharging_Release) · Sistemas Distribuidos, en equipo (Python)<br/>
+[MPI-IC](https://github.com/Mej32/MPI-IC) · Paralelización con MPI (C)<br/>
+[P2-UA-Estudio](https://github.com/Mej32/P2-UA-Estudio) · C++<br/>
+[Practica_3_HADA](https://github.com/Mej32/Practica_3_HADA) · C#
 
----
+</sub>
+</td>
+<td width="50%" valign="top">
+<sub>
 
-<div align="center">
+**🎯 Próximos retos**<br/>
+<img src="./flecha.svg" alt="➜" width="28"/> Terminar la carrera (2026-27)<br/>
+<img src="./flecha.svg" alt="➜" width="28"/> Sacar adelante Komainu como TFG<br/>
+<img src="./flecha.svg" alt="➜" width="28"/> Preparar el CCNA<br/>
+<img src="./flecha.svg" alt="➜" width="28"/> [Máster en Ciberseguridad de la UA](https://web.ua.es/es/masteres/ciberseguridad/)
 
-*«Si funciona, entiende por qué. Si no funciona, mejor: vas a aprender más.»*
+</sub>
+</td>
+</tr>
+</table>
 
-</div>
+<details>
+<summary><b>🏆 Logros por área</b></summary>
+
+| Área | Logros |
+|---|---|
+| 🐧 **Sistemas** | Linux From Scratch completado · Arch Linux como sistema diario |
+| 🌐 **Redes** | VLANs, OSPF y VRRP en el homelab · Prácticas de DMVPN, IPSec y EIGRP · Laboratorios en GNS3 |
+| 🏠 **Self-hosting** | Raspberry Pi 5 con Pi-hole (DNS/DHCP), Tailscale, Nextcloud + Collabora y Samba en Docker |
+| ☁️ **Cloud** | WordPress en alta disponibilidad en AWS (VPC, EFS, ALB, OpenVPN) |
+| 🛡️ **Seguridad** | IDS con Snort en AWS · Desarrollando un IDS propio a nivel de kernel |
+| ⚙️ **Paralelismo y distribuidos** | Paralelización con MPI · Práctica distribuida con Kafka en AWS (en equipo) |
+| 💻 **Desarrollo** | Proyectos en C, C++, C#, Python y Laravel |
+| 🖥️ **Hardware** | Montaje de mi propio PC (Ryzen 7 9700X + RTX 3060) · SAI configurado en casa |
+
+</details>
+
+<details>
+<summary><b>🧑‍💻 Sobre mí</b></summary>
+
+```yaml
+nombre: Jesús Ballesteros Navarro
+alias: Mej
+ubicación: Alicante, España
+estudios: Ingeniería Informática, 4º curso (EPS, UA)
+sistema: Arch Linux + Hyprland + Kitty
+idiomas: [Castellano, Valenciano B2, Inglés B1]
+objetivo: Administración de sistemas y redes
+especialización futura: Ciberseguridad
+```
+
+</details>
+
+<details>
+<summary><b>🔥 Lo que me mueve y hacia dónde voy</b></summary>
+
+- 🔧 **Entender las cosas por dentro.** Por eso monté un Linux desde cero.
+- 🏠 **Aprender rompiendo (y arreglando).** Mi homelab es mi banco de pruebas.
+- ✈️ **Trabajar en infraestructuras que no pueden fallar.** Redes y sistemas de los que depende gente de verdad.
+- 📈 **Crecer paso a paso.** Terminar la carrera, certificarme y seguir subiendo.
+
+Quiero especializarme en **ciberseguridad** y tengo como objetivo cursar el **[Máster Universitario en Ciberseguridad](https://web.ua.es/es/masteres/ciberseguridad/) de la Universidad de Alicante**. Mi base en sistemas y redes es el punto de partida, y Komainu, mi primer gran paso.
+
+</details>
+
+<div align="center"><sub><i>«Si funciona, entiende por qué. Si no funciona, mejor: vas a aprender más.»</i></sub></div>
